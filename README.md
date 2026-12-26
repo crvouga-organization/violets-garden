@@ -21,12 +21,12 @@ build ships with zero image or audio files.
 
 ### Controls
 
-| Action  | Touch (phone / tablet)          | Keyboard (desktop)         |
-| ------- | ------------------------------- | -------------------------- |
-| Move    | Swipe on the board, or D-pad    | Arrow keys / WASD          |
-| Undo    | ↶ button                        | `Z` or `Backspace`         |
-| Restart | ↻ button                        | `R`                        |
-| Pause   | ⏸ button (top left)             | `Esc` or `P`               |
+| Action  | Touch (phone / tablet)       | Keyboard (desktop) |
+| ------- | ---------------------------- | ------------------ |
+| Move    | Swipe on the board, or D-pad | Arrow keys / WASD  |
+| Undo    | ↶ button                     | `Z` or `Backspace` |
+| Restart | ↻ button                     | `R`                |
+| Pause   | ⏸ button (top left)          | `Esc` or `P`       |
 
 Music and sound can be toggled from the main menu or the pause menu; settings and level
 progress are stored in `localStorage`.

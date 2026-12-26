@@ -15,7 +15,10 @@ export default defineConfig({
         advancedChunks: {
           groups: [
             { name: 'phaser', test: /node_modules[\\/]phaser[\\/]/ },
-            { name: 'tone', test: /node_modules[\\/](tone|standardized-audio-context|automation-events)[\\/]/ },
+            {
+              name: 'tone',
+              test: /node_modules[\\/](tone|standardized-audio-context|automation-events)[\\/]/,
+            },
           ],
         },
       },
