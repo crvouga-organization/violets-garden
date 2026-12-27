@@ -63,10 +63,10 @@ docker run --rm -p 8080:80 violets-garden   # http://localhost:8080
 
 ### Deployment
 
-Hosted on the shared fleet from [crvouga/workspace](https://github.com/crvouga-organization/personal)
-(see its [llms.txt](https://raw.githubusercontent.com/crvouga-organization/personal/main/llms.txt)). Every push
-to `main` builds the Dockerfile and publishes `ghcr.io/crvouga/chrisvouga-violets-garden`, which the
-fleet then deploys.
+[Deploy](.github/workflows/deploy.yml) builds the Dockerfile, pushes the
+image to Docker Hub and applies the repository's [OpenTofu plan](infra/)
+on each push to `main`. The [manifest](hosting.json) defines the Railway
+service and public hostname. Redeploy by running Deploy on `main`.
 
 ### Project layout
 
