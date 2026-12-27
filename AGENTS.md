@@ -1,9 +1,7 @@
 # Agent notes
 
-Shared infra (Vault, Turborepo remote cache, R2 object store, hosting):
-https://raw.githubusercontent.com/crvouga-organization/personal/main/llms.txt
-
-Hosting: this repo is deployed to the managed fleet in `crvouga-organization/personal` as service
-`violets-garden`. Pushes to `main` run `.github/workflows/publish.yml`, which builds the
-`Dockerfile` (static Vite build served by nginx on port 80) and publishes
-`ghcr.io/crvouga/chrisvouga-violets-garden`. Never deploy by hand.
+[Deploy](.github/workflows/deploy.yml) builds the Dockerfile, pushes the
+image to Docker Hub and applies the repository's [OpenTofu plan](infra/)
+on each push to `main`. The [manifest](hosting.json) defines the Railway
+service and public hostname. Redeploy by running Deploy on `main`.
+Keep the Vite build served by nginx on port 80. Never deploy by hand.
